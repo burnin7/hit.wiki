@@ -1,0 +1,18 @@
+Treinos
+    Treino 1 (Atual)
+        Exercicio 1
+            Nome 
+            Carga
+            Quantidade de Repetições
+            Número de Séries
+            Tempo de Intervalo
+            Grupamento Muscular
+            Observação
+            Vídeo Explicativo - Link do Youtube (Canal da Ranielle)
+        Exercicio 2
+        Exercicio 3
+        Exercicio 4
+    Treino 2
+    Treino 3
+    Treino 4
+    Treino 5
